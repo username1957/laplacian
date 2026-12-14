@@ -1,0 +1,8 @@
+{
+  "note": "Direct graph corruption (random shortcut edges) is distinct from observation noise. Feature-space k-NN reconstruction trivially assigns near-zero stability to shortcuts unsupported by feature geometry.",
+  "n_base_edges": 7394,
+  "n_injected_shortcuts": 369,
+  "mean_stability_base_edges": 0.4184338652961861,
+  "mean_stability_injected_shortcuts": 0.0047425474254742545,
+  "frac_injected_with_zero_stability": 0.9539295392953929
+}

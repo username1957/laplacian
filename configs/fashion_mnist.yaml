@@ -1,0 +1,22 @@
+dataset: fashion_mnist
+n_train: 10000
+n_val: 2000
+n_test: 2000
+pca_dim: 40
+label_budgets: [200, 1000]
+feature_noise_levels: [0.0, 0.5]
+seeds: [0, 1, 2, 3, 4]
+k: 15
+num_perturbations: 20
+tau_scale: 0.75
+shuffle_bins: 10
+lambda_grid: [0.1, 0.5, 1.0, 2.5, 5.0, 10.0]
+model:
+  hidden_dims: [64, 64]
+  embed_dim: 16
+training:
+  lr: 0.001
+  weight_decay: 0.0
+  max_epochs: 300
+  patience: 50
+  device: cpu

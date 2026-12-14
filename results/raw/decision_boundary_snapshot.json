@@ -1,0 +1,35 @@
+{
+  "noise": 0.3,
+  "n_labeled": 20,
+  "seed": 0,
+  "methods": {
+    "supervised": {
+      "best_lam": 0.0,
+      "val_acc": 86.50000095367432,
+      "test_acc": 84.50000286102295,
+      "effective_rank_test": 1.018749414429269,
+      "fisher_sep_test": 1.2442371879332061
+    },
+    "standard_laplacian": {
+      "best_lam": 10.0,
+      "val_acc": 87.25000023841858,
+      "test_acc": 86.50000095367432,
+      "effective_rank_test": 1.012249699609233,
+      "fisher_sep_test": 1.5242694481173333
+    },
+    "mutual_knn": {
+      "best_lam": 25.0,
+      "val_acc": 87.5,
+      "test_acc": 86.2500011920929,
+      "effective_rank_test": 1.0117866508591005,
+      "fisher_sep_test": 1.4524831169677446
+    },
+    "stability_weighted": {
+      "best_lam": 10.0,
+      "val_acc": 87.25000023841858,
+      "test_acc": 87.00000047683716,
+      "effective_rank_test": 1.0139479799212336,
+      "fisher_sep_test": 1.5229566482703407
+    }
+  }
+}

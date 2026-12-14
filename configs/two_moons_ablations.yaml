@@ -1,0 +1,25 @@
+dataset: two_moons
+n_samples: 2000
+train_frac: 0.60
+val_frac: 0.20
+base_noise_levels: [0.20, 0.30]
+base_n_labeled: 20
+seeds: [0, 1, 2, 3, 4]
+base_k: 10
+base_num_perturbations: 20
+base_tau_scale: 0.75
+shuffle_bins: 10
+lambda_grid: [0.1, 0.5, 1.0, 2.5, 5.0, 10.0, 25.0, 50.0]
+tau_scale_sweep: [0.05, 0.15, 0.30, 0.50, 0.75, 1.00, 1.50]
+num_perturbations_sweep: [5, 10, 20, 40]
+k_sweep: [5, 10, 15, 30]
+lambda_failure_sweep: [0.0, 0.1, 0.5, 1.0, 5.0, 25.0, 100.0, 500.0]
+model:
+  hidden_dims: [64, 64]
+  embed_dim: 16
+training:
+  lr: 0.001
+  weight_decay: 0.0
+  max_epochs: 600
+  patience: 80
+  device: cpu
